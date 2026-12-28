@@ -1,0 +1,8 @@
+{
+  "title": "Coastal pottery studio",
+  "shots": [
+    {"id": "arrival", "subject": "A ceramic workshop", "action": "morning sun moves across the courtyard", "setting": "a coastal studio with pale walls", "lighting": "soft morning daylight", "framing": "wide", "movement": "locked", "start": "courtyard entrance", "end": "courtyard entrance", "pace": "still", "mood": "quiet and observational"},
+    {"id": "wheel", "subject": "A potter's hands", "action": "slowly shape a clay bowl", "setting": "a wooden workbench beside a window", "lighting": "diffused daylight", "framing": "close-up", "movement": "dolly", "start": "edge of the workbench", "end": "directly beside the bowl", "pace": "slow", "mood": "warm and tactile"},
+    {"id": "finish", "subject": "The completed bowl", "action": "rests on a linen cloth", "setting": "a simple display shelf", "lighting": "soft side light", "framing": "medium", "movement": "orbit", "start": "front of the bowl", "end": "front of the bowl", "pace": "steady", "mood": "gentle and polished"}
+  ]
+}
